@@ -38,9 +38,13 @@ Contains one line: #define CLOUDS_DETAILS 4.0
 File:/shaders/glsl/includes/options/preset/clouds.glsl
 
 Contents:
+
 #define CLOUDS_AMOUNT 0.5
+
 #define CLOUDS_SOFTNESS 1.0
+
 #define CLOUDS_SHADOW_DARKENING 0.25
+
 etc.
 
 
