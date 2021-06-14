@@ -18,7 +18,7 @@ It helps to prevent situations when two or more developers works on  the same ta
 
 ### Ready for development 
  This column contains tasks which are ready for development. These tasks are fully described. Developer understands what he should do to complete the task described in card in this column. But tasks in this column are not in development yet. Each developer can have 1 or 2 cards in this column. When developer is ready to start a work on the task he should move this card to the next column (in progress). 
-**Do not assign yourself to a card if you don't fully understand what you should do. Analyze a task described in the card before assign yourself to it!!!**
+**_Do not assign yourself to a card if you don't fully understand what you should do. Analyze a task described in the card before assign yourself to it!!!_**
 
 ### In progress 
  This column contains tasks which are in a process of development. Each developer can have only 1 card in this column. When task is ready and fully functional and link to Pull Request is provided in the comments  in this card it can be moved to the next column (code review)
