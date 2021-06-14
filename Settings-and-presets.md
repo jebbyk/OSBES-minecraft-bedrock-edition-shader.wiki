@@ -17,6 +17,7 @@ Dirrectory for settings and presets /shaders/glsl/includes/options
 
 ### Each option should be defined in separate file named as actual option name with .glsl file type
 In this file should be presented only one line containing "#define OPTION_NAME [value]"
+If value is boolen [0, 1] than [value] stays empty 
 
 
 ### For example clouds details option should be implemented like this:
@@ -24,6 +25,10 @@ In this file should be presented only one line containing "#define OPTION_NAME [
 File: /shaders/glsl/includes/options/quality_settings/clouds_details.glsl
 
 Contains one line: #define CLOUDS_DETAILS 4.0
+
+File: /shaders/glsl/includes/options/quality_settings/clouds_enabled.glsl
+
+Contains one line: #define CLOUDS_ENABLED or // #define CLOUDS_ENABLED
 
 
 ## Preset settings 
