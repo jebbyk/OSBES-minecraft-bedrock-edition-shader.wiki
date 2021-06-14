@@ -56,4 +56,5 @@ Contents:
 
 etc.
 
+Settings and options files are included in shader files where they are needed and defines from them are used instead of hardcoded values
 
