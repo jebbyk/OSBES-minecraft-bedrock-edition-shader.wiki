@@ -26,9 +26,12 @@ File: /shaders/glsl/includes/options/quality_settings/clouds_details.glsl
 
 Contains one line: #define CLOUDS_DETAILS 4.0
 
+
 File: /shaders/glsl/includes/options/quality_settings/clouds_enabled.glsl
 
-Contains one line: #define CLOUDS_ENABLED or // #define CLOUDS_ENABLED
+Contains one line: #define CLOUDS_ENABLED (on) 
+
+or // #define CLOUDS_ENABLED (off)
 
 
 ## Preset settings 
