@@ -2,9 +2,11 @@
 
 Dirrectory for settings and presets /shaders/glsl/includes/options
 
+
 ## Quality settings 
 
 .../options/quality_settings subdirectory
+
 
 ### all settings are grouped:
  - clouds quality settings (.../quality_settings/clouds directory)
@@ -12,16 +14,22 @@ Dirrectory for settings and presets /shaders/glsl/includes/options
  - surface quality settings (.../quality_settings/surface directory)
  - other quality settings (.../quality_settings/other directory)
 
+
 ### Each option should be defined in separate file named as actual option name with .glsl file type
 In this file should be presented only one line containing "#define OPTION_NAME [value]"
 
+
 ### For example clouds details option should be implemented like this:
+
 File: /shaders/glsl/includes/options/quality_settings/clouds_details.glsl
+
 Contains one line: #define CLOUDS_DETAILS 4.0
+
 
 ## Preset settings 
 
 ../options/preset subdirectory 
+
 
 ### All settings are grouped into .glsl files
 ### Each file named as a group of settings:
@@ -30,6 +38,7 @@ Contains one line: #define CLOUDS_DETAILS 4.0
  - fogs
  - surface
  - animation
+
 
 ### Each file contains bunch of defines
 
